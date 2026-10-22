@@ -1,0 +1,1 @@
+# Segmenta-o-com-Limiariza-o-Global
