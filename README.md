@@ -253,26 +253,11 @@ A saída do sistema deve incluir:
 
 ---
 
-## Contribuição
+## Autores
 
-Contribuições são bem-vindas. Para colaborar:
-
-1. faça um fork do projeto;
-2. crie uma branch para sua funcionalidade;
-3. implemente as alterações;
-4. envie um pull request com descrição clara do problema resolvido.
-
----
-
-## Licença
-
-Este projeto está sob licença MIT. Consulte o arquivo LICENSE para mais detalhes.
-
----
-
-## Autor
-
-Nome do autor / equipe responsável pelo desenvolvimento do projeto.
+Equipe responsável pelo desenvolvimento do projeto:
+Helder Vinicius
+Luiz Edson
 
 ---
 
