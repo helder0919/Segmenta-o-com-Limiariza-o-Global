@@ -1,0 +1,22 @@
+# Cache e ambiente virtual Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Arquivos de sistema e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# Ignora dados pré-processados gerados localmente, mantendo o .gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Ignora todos os resultados e subpastas gerados (masks, panels, csv), mantendo o .gitkeep
+results/*
+!results/.gitkeep
